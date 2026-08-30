@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("operacionesAritmeticas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+211406b09adf7d56b63ded60df03163689c5aeac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+88bd361a860802fbe22b93916b79225ced2e7700")]
 [assembly: System.Reflection.AssemblyProductAttribute("operacionesAritmeticas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("operacionesAritmeticas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
