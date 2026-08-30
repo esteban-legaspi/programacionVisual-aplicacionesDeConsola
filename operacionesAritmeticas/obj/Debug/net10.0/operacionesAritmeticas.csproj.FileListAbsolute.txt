@@ -1,0 +1,15 @@
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/bin/Debug/net10.0/operacionesAritmeticas
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/bin/Debug/net10.0/operacionesAritmeticas.deps.json
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/bin/Debug/net10.0/operacionesAritmeticas.runtimeconfig.json
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/bin/Debug/net10.0/operacionesAritmeticas.dll
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/bin/Debug/net10.0/operacionesAritmeticas.pdb
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.AssemblyInfoInputs.cache
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.AssemblyInfo.cs
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.csproj.CoreCompileInputs.cache
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.sourcelink.json
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.dll
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/refint/operacionesAritmeticas.dll
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.pdb
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/operacionesAritmeticas.genruntimeconfig.cache
+/workspaces/programacionVisual-aplicacionesDeConsola/operacionesAritmeticas/obj/Debug/net10.0/ref/operacionesAritmeticas.dll
