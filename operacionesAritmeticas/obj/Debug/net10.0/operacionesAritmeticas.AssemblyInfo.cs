@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("operacionesAritmeticas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e02c913ed5af7d121cb217043826316e67a1530")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c5ab4a1e9e532ae267fbc41f9ac59e86441f48b")]
 [assembly: System.Reflection.AssemblyProductAttribute("operacionesAritmeticas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("operacionesAritmeticas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
